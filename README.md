@@ -2,7 +2,7 @@
 
 Predict which telecom customers are about to leave, explain why, and suggest how to keep them - delivered as a Jupyter notebook (full ML pipeline) and an interactive **Streamlit** app.
 
-> **Live demo:** _not deployed yet_ - see [Deploy on Streamlit Cloud](#deploy-on-streamlit-cloud-optional) (takes about two minutes).
+> > **Live demo:** [Open the app](https://customer-churn-prediction-nzs9ahz6kwuzmzzowqevkw.streamlit.app)
 
 ## What it does
 
