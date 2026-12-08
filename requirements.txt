@@ -1,0 +1,8 @@
+# Runtime dependencies for the Streamlit app (tested with Python 3.12)
+streamlit>=1.50
+pandas==3.0.6
+numpy==2.5.4
+scikit-learn==1.9.1        # pinned: the exported model is a pickle, keep the same version it was trained with
+imbalanced-learn==0.14.2
+joblib>=1.4
+matplotlib>=3.9
